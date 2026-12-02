@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026.11.27",
+    "no": "No.2026-48",
+    "title": "検査実施料に関するお知らせ",
+    "category": "実施料",
+    "summary": "FOLR1タンパク、神経膠腫におけるBRAF遺伝子検査（次世代ｼｰｹﾝｼﾝｸﾞ）及びBRAF融合遺伝子検査（次世代ｼｰｹﾝｼﾝｸﾞ）、がんゲノムプロファイリング検査",
+    "keywords": "",
+    "pdf": "https://www.oml-inc.jp/wp-content/uploads/2026/12/info2026-48.pdf"
+  },
+  {
+    "date": "2026.11.25",
+    "no": "No.2026-47",
+    "title": "年末年始の業務日程および保存不適検体の年内最終受付日のお知らせ",
+    "category": "受託日程",
+    "summary": "年末年始の業務日程、保存不適検体の年内最終受付日、年内報告可能最終受付日・年内最終受付日のお知らせ",
+    "keywords": "",
+    "pdf": "https://www.oml-inc.jp/wp-content/uploads/2026/12/info2026-47.pdf"
+  },
+  {
     "date": "2026.11.13",
     "no": "No.2026-46",
     "title": "新規受託項目のお知らせ",
@@ -2519,23 +2537,5 @@
     "summary": "抗カルジオリピン抗体 IgG/EIA、抗カルジオリピン抗体 IgM/EIA、抗β2グリコプロテインⅠ抗体 IgG/CLEIA、抗β2グリコプロテインⅠ抗体 IgM/CLEIA",
     "keywords": "",
     "pdf": "https://www.oml-inc.jp/wp-content/uploads/2022/05/info2021-55.pdf"
-  },
-  {
-    "date": "2021.12.03",
-    "no": "No.2021-54",
-    "title": "年末年始の休日緊急検査のお知らせ",
-    "category": "受託日程",
-    "summary": "年末年始の休日期間中の緊急検査受託時間、実施項目のお知らせ",
-    "keywords": "年末年始 休日 緊急検査",
-    "pdf": "https://www.oml-inc.jp/wp-content/uploads/2022/05/info2021-54.pdf"
-  },
-  {
-    "date": "2021.12.03",
-    "no": "No.2021-53",
-    "title": "年末年始の業務日程および保存不適検体の年内最終受付日のお知らせ",
-    "category": "受託日程",
-    "summary": "年末年始の業務日程、保存不適検体の年内最終受付日および年内報告可能最終受付日・年内最終受付日のお知らせ",
-    "keywords": "年末年始 業務日程 保存不適検体 受付日 休日",
-    "pdf": "https://www.oml-inc.jp/wp-content/uploads/2022/05/info2021-53.pdf"
   }
 ]
